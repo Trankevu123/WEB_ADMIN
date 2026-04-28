@@ -1,0 +1,90 @@
+/* Khung ngoài cùng bao phủ toàn màn hình */
+.container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  background-color: #fff;
+}
+
+/* ========================================= */
+/* 🟢 PHẦN BÊN TRÁI: KHU VỰC FORM ĐĂNG NHẬP  */
+/* ========================================= */
+.leftPanel {
+  flex: 0 0 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0052D4 0%, #4364F7 50%, #6FB1FC 100%);
+  padding: 20px;
+}
+
+.loginCard {
+  width: 400px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  border: none;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.headerTitle {
+  color: #1677ff !important;
+  margin: 0 !important;
+  font-weight: 800 !important;
+}
+
+.headerSubtitle {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.inputField {
+  border-radius: 8px;
+}
+
+.submitButton {
+  font-weight: bold;
+  height: 48px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* ========================================= */
+/* ⚪ PHẦN BÊN PHẢI: KHU VỰC LOGO & TEXT     */
+/* ========================================= */
+.rightPanel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: #fff;
+  color: #1e293b;
+}
+
+.logo {
+  width: 350px;
+  margin-bottom: 40px;
+  /* Thuộc tính này giúp xóa phông trắng của ảnh */
+  mix-blend-mode: multiply; 
+}
+
+.welcomeTitle {
+  color: #1e293b !important;
+  margin: 0 !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.5px;
+}
+
+.welcomeDesc {
+  color: #64748b;
+  font-size: 16px;
+  text-align: center;
+  margin-top: 16px;
+  max-width: 400px;
+  line-height: 1.6;
+}
